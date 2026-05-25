@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pixel Legacy | Feedback</title>
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <div id="wrapper">
+
+        <header>
+    <div class="logo-area">
+        <h1><span class="logo-pixel">Pixel</span> Legacy</h1>
+        <p class="tagline">Exploring the history, development, and culture behind iconic video games.</p>
+    </div>
+</header>
+
+        <nav>
+            <ul id="navlist">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="arkham.html">Arkham Trilogy</a></li>
+                <li><a href="godofwar.html">God of War</a></li>
+                <li><a href="callofduty.html">Call of Duty</a></li>
+                <li><a href="spacemarine.html">Space Marine</a></li>
+                <li><a href="granturismo.html">Gran Turismo</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="game-hero feedback-hero">
+                <h2>Website Feedback</h2>
+                <p>
+                    Pixel Legacy is designed for both gamers and non-gamers. This feedback form allows
+                    visitors to share their opinions about the website, the games featured, and the type
+                    of content they would like to see in the future.
+                </p>
+            </section>
+
+            <section class="content-block">
+                <h2>Tell Us What You Think</h2>
+                <p>
+                    Please complete the form below. Required fields must be filled in before the form
+                    can be submitted.
+                </p>
+
+                <form id="feedback-form" action="#" method="post">
+
+                    <fieldset>
+                        <legend>Visitor Details</legend>
+
+                        <p>
+                            <label for="fullname">Full Name:</label>
+                            <input type="text" id="fullname" name="fullname" size="35" maxlength="50" required>
+                        </p>
+
+                        <p>
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email" size="35" maxlength="60" required>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Gaming Interest</legend>
+
+                        <p>
+                            <label for="visitor-type">Which best describes you?</label>
+                            <select id="visitor-type" name="visitor-type" required>
+                                <option value="">Select one option</option>
+                                <option value="gamer">I am a gamer</option>
+                                <option value="casual-gamer">I am a casual gamer</option>
+                                <option value="non-gamer">I am not a gamer, but I am interested in the topic</option>
+                                <option value="student">I am viewing this as a student/researcher</option>
+                            </select>
+                        </p>
+
+                        <p>
+                            <label for="favourite-franchise">Which featured franchise interests you the most?</label>
+                            <select id="favourite-franchise" name="favourite-franchise" required>
+                                <option value="">Select a franchise</option>
+                                <option value="batman-arkham">Batman Arkham Trilogy</option>
+                                <option value="god-of-war">God of War</option>
+                                <option value="call-of-duty">Call of Duty</option>
+                                <option value="space-marine">Space Marine</option>
+                                <option value="gran-turismo">Gran Turismo</option>
+                            </select>
+                        </p>
+
+                        <p>Did the website make gaming culture easier to understand?</p>
+
+                        <p>
+                            <input type="radio" id="yes" name="understanding" value="yes" required>
+                            <label for="yes">Yes</label>
+
+                            <input type="radio" id="somewhat" name="understanding" value="somewhat">
+                            <label for="somewhat">Somewhat</label>
+
+                            <input type="radio" id="no" name="understanding" value="no">
+                            <label for="no">No</label>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Website Features</legend>
+
+                        <p>Select the parts of the website you enjoyed:</p>
+
+                        <p>
+                            <input type="checkbox" id="history" name="features" value="history">
+                            <label for="history">Game history</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="development" name="features" value="development">
+                            <label for="development">Development and design explanations</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="community" name="features" value="community">
+                            <label for="community">Community and culture sections</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="media" name="features" value="media">
+                            <label for="media">Images, GIFs, and short clips</label>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Your Message</legend>
+
+                        <p>
+                            <label for="rating">Rate the website from 1 to 5:</label>
+                            <input type="number" id="rating" name="rating" min="1" max="5" required>
+                        </p>
+
+                        <p>
+                            <label for="message">Suggestions or comments:</label><br>
+                            <textarea id="message" name="message" rows="6" cols="50" required></textarea>
+                        </p>
+                    </fieldset>
+
+                    <p class="form-buttons">
+                        <input type="submit" value="Submit Feedback">
+                        <input type="reset" value="Clear Form">
+                    </p>
+
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Pixel Legacy. Created for Web & Multimedia Development.</p>
+            <p><a href="#wrapper">Back to top</a></p>
+        </footer>
+
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
